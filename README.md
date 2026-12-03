@@ -99,18 +99,6 @@
 
 ---
 
-### 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=23wh1a0519&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=23wh1a0519&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=23wh1a0519&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 📫 Let's Connect!
 
