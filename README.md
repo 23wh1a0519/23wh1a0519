@@ -1,65 +1,111 @@
-<h1 align="center">Hi there, I'm Kolasani Vyshnavi 👋</h1>
+# Hi there, I'm Kolasani Vyshnavi 👋
 
-<p align="center">
-  Aspiring Software Engineer | Passionate about Problem Solving, DSA & Building Impactful Projects 🚀
-</p>
+\<p align="center">   \<b>Aspiring Software Engineer | Problem Solver | AI/ML & Full-Stack Developer\</b>   \<br/>   Passionate about Data Structures, Algorithms, Intelligent Systems and Building Scalable Solutions 🚀 \</p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 B.Tech in Computer Science at **BVRIT Hyderabad College of Engineering for Women** (2023–2027) | CGPA: 9.23
-- 🏅 Top 1% WE Program Scholar by TalentSprint (Supported by Google)
-- 💡 Enthusiastic about **DSA**, **Game Development**, and **Frontend Tech**
-- 💪 Preparing for roles at top tech companies like Google, Flipkart, and Microsoft
+- 🎓 B.Tech in Computer Science Engineering at **BVRIT Hyderabad College of Engineering for Women** (2023–2027).
+- 📊 CGPA: **9.25/10.0**
+- 🏅 WE Program Scholar – Selected among the **Top 100 nationally (0.45%)** from 22,000+ applicants by TalentSprint (Google-supported).
+- 💻 Solved **500+ problems** across LeetCode, HackerRank and CodeChef.
+- 🧠 Interested in **DSA, Software Engineering, Artificial Intelligence, Machine Learning and System Design**.
+- 🚀 Enjoy exploring challenging problems and developing technology-driven solutions.
 
 ---
 
-### 💼 Projects
+### 💼 Featured Projects
 
-- 🌤️ [Weather Forecast & Trip Planner](https://github.com/23wh1a0519/23wh1a0519/blob/main/WEATHER_FORECAST.py)  
-  ➤ Combines real-time weather forecasting and tour planning using Python Tkinter  
-  ➤ Tech: Python, Tkinter, OpenWeatherMap API
+**🚦 AI-Powered Traffic Control System Using Reinforcement Learning**
 
-- 🌊 [Deep Sea Diver – Ocean Adventure Game](https://gitlab.com/ocean-exploration-survival-adventure-game/deep-sea-diver)  
-  ➤ Game involving mini challenges inspired by Whack-a-Mole using Godot Engine  
-  ➤ Tech: GDScript, Game Design, Animation
+- Developed an intelligent traffic signal optimization system using Q-Learning and YOLO-based vehicle detection.
+- Integrated OpenCV for real-time vehicle detection and traffic state representation.
+- Designed reward mechanisms to optimize traffic flow and reduce waiting time.
+- **Tech:** Python, JavaScript, OpenCV, YOLO, Q-Learning, REST APIs.
 
-- 🧩 Hangman | 🛡 Caesar Cipher | 🎮 Rock Paper Scissors  
-  ➤ Built fun, interactive command-line games to strengthen logic and conditionals  
-  ➤ Tech: Python
+**🎁 RAG-Based Intelligent Recommendation Engine**
 
----
+- Developed a semantic recommendation system using Retrieval-Augmented Generation.
+- Implemented vector embeddings and FAISS for efficient similarity-based retrieval.
+- Integrated Large Language Models to generate personalized and context-aware recommendations.
+- **Tech:** Python, TensorFlow, LangChain, FAISS, Vector Embeddings, LLMs.
 
-### 🛠 Tech Stack
+**🤝 Full-Stack Web Application – Orphan Adoption Platform**
 
-- **Languages**: Python, C, C++, HTML, CSS  
-- **Frameworks**: Tkinter, Godot (GDScript)  
-- **Tools**: Git, MySQL  
-- **Platforms**: Linux, Windows  
-- **Soft Skills**: Leadership, Problem-Solving, Time Management
+- Developed a web platform connecting orphanages, adoption agencies and prospective families.
+- Implemented agency dashboards, family applications and preference-based matching.
+- Designed database structures and responsive user interfaces.
+- **Tech:** JavaScript, HTML, CSS, Bootstrap, MySQL.
 
----
-
-### 🏆 Achievements
-
-- 🎓 **TalentSprint WE Program Scholar** (100% + ₹1 lakh merit scholarship)
-- 💡 **Google Girl India Hackathon 2024** – Participant
-- 📜 HTML & CSS Course by Microsoft – Certified
-- 🏁 CodeSprint – Participation Certificate
+🔗 **Explore my projects:** [GitHub Repositories](https://github.com/23wh1a0519?tab=repositories)
 
 ---
 
-### 📫 Connect With Me
+### 🛠️ Tech Stack
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/kolasani-vyshnavi-371279293)  
-- 📧 [kolasanivyshnavi@gmail.com](mailto:kolasanivyshnavi@gmail.com)  
-- 💻 [GitHub: @23wh1a0519](https://github.com/23wh1a0519)  
-- 🌟 [Smart Interviews Profile](https://smartinterviews.in/profile/Vyshu1234)
+**Programming Languages**
+
+\<p>   \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \</p>
+
+**Web Development**
+
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/> \</p>
+
+**AI / Machine Learning**
+
+\<p>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/> \</p>
+
+**Tools & Platforms**
+
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)"/> \</p>
 
 ---
 
-<p align="center">
-  🚀 “Success is no accident. It is hard work, perseverance, and love for what you are doing.” 🚀
-</p>
+### 🏆 Achievements & Recognition
 
+- 🥇 **Flipkart GRiD 8.0:** National Semi-Finalist – Flipkart Early Careers (2026).
+- 🏅 **WE Program – TalentSprint (Google-supported):** Selected among Top 100 nationally from 22,000+ applicants; awarded 100% scholarship and ₹1 lakh merit grant.
+- 🚀 **Smart India Hackathon(internal round):** Top 45 among 120+ teams.
+- 💻 **Competitive Programming:** Solved 500+ problems across LeetCode, HackerRank and CodeChef.
+- 📜 **Microsoft:** Certified in Web Development.
+
+---
+
+### 📈 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=23wh1a0519&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=23wh1a0519\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=23wh1a0519&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=23wh1a0519\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=23wh1a0519&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=23wh1a0519\&theme=tokyonight\&hide_border=true)"/>
+\</p>
+
+---
+
+### 📫 Let's Connect!
+
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/kolasani-vyshnavi-371279293](https://www.linkedin.com/in/kolasani-vyshnavi-371279293)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:kolasanivyshnavi\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/23wh1a0519](https://github.com/23wh1a0519)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://smartinterviews.in/profile/Vyshu1234](https://smartinterviews.in/profile/Vyshu1234)">
+&#x20;   \<img src="[https://img.shields.io/badge/Smart_Interviews-FF6B35?style=for-the-badge](https://img.shields.io/badge/Smart_Interviews-FF6B35?style=for-the-badge)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; 💡 \<i>Keep learning. Keep building. Keep solving.\</i> 🚀
+&#x20; \<br/>
+&#x20; \<b>Turning ideas into impactful solutions, one problem at a time.\</b>
+\</p>
